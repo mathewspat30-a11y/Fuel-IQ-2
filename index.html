@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#262321" />
+<meta name="description" content="FuelIQ helps teams record fuel activity, manage vehicles and understand fleet operating costs." />
+<title>FuelIQ — Fleet operations, made clear</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div id="publicView" class="public">
+  <header class="public-nav">
+    <a class="brand" href="#top" aria-label="FuelIQ home"><span class="brand-mark">FQ</span><span>Fuel<em>IQ</em></span></a>
+    <nav class="nav-links"><a href="#capabilities">Capabilities</a><a href="#workflow">How it works</a><a href="#principle">Our approach</a></nav>
+    <div class="nav-cta"><button class="btn btn-dark btn-sm" data-action="open-workspace">Open workspace <span>↗</span></button></div>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div>
+        <div class="eyebrow">Fleet operations, made clear</div>
+        <h1>Know where your fuel goes. <span>Control what it costs.</span></h1>
+        <p class="hero-copy">FuelIQ gives your team one practical place to record fuel purchases, organise vehicles and drivers, and understand the operating costs behind every journey.</p>
+        <div class="hero-actions"><button class="btn btn-primary" data-action="open-workspace">Start with your own data <span>→</span></button><a class="btn btn-quiet" href="#capabilities">Explore the platform</a></div>
+        <div class="hero-note">No preloaded customer records. Your workspace starts empty and builds around your business.</div>
+      </div>
+      <div class="hero-visual" aria-label="Illustrative FuelIQ interface preview">
+        <div class="visual-glow"></div><div class="visual-grid"></div>
+        <div class="visual-top"><div><div class="visual-label">FUELIQ / WORKSPACE PREVIEW</div><strong style="display:block;font-family:var(--display);font-size:18px;margin-top:5px">Fleet overview</strong></div><span class="visual-status">YOUR DATA ONLY</span></div>
+        <div class="visual-panel"><div class="visual-panel-head"><strong>Workspace snapshot</strong><span>Ready for your records</span></div>
+          <div class="visual-metrics"><div class="visual-metric"><small>Vehicles</small><strong>—</strong><span>Add your fleet</span></div><div class="visual-metric"><small>Fuel spend</small><strong>—</strong><span>Awaiting records</span></div><div class="visual-metric"><small>Fuel volume</small><strong>—</strong><span>Awaiting records</span></div></div>
+          <div class="visual-empty">Your business figures appear here after you add vehicles, fuel receipts and trip records. No sample customers or fabricated totals.</div>
+        </div>
+        <div class="visual-lower"><div class="visual-chart"><div class="visual-chart-title">Fuel expenditure trend</div><div class="visual-empty">The chart stays empty until your first real fuel receipt is saved.</div></div><div class="visual-checklist"><strong>Built around your operation</strong><p>Vehicles, drivers, fuel records, trips and verified fuel prices.</p><div style="height:1px;background:rgba(255,255,255,.1);margin-top:12px"></div><p>Reports grow as your records grow.</p></div></div>
+        <div class="visual-foot"><span>FuelIQ · Operations workspace</span><b>Records first. Insight next.</b></div>
+      </div>
+    </section>
+    <section id="capabilities" class="public-section white"><div class="section-inner"><div class="section-head"><div class="eyebrow">The essentials, connected</div><h2>One workspace for the details that move your fleet.</h2><p>Start with accurate records. Build a useful operational picture without pretending to know information your team has not entered.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-icon">01</div><h3>Vehicle register</h3><p>Keep vehicle details, fuel types, status and fleet references in one organised list.</p></article>
+        <article class="feature-card"><div class="feature-icon">02</div><h3>Fuel records</h3><p>Record litres, prices, odometer readings, suppliers and receipt dates.</p></article>
+        <article class="feature-card"><div class="feature-icon">03</div><h3>Trip tracking</h3><p>Capture routes, distances, drivers and trip purposes for better context.</p></article>
+        <article class="feature-card"><div class="feature-icon">04</div><h3>Cost visibility</h3><p>Review actual expenditure, consumption and trends derived from saved entries.</p></article>
+        <article class="feature-card"><div class="feature-icon">05</div><h3>Nearby stations</h3><p>Use your location to find mapped petrol stations, compare distances and open driving directions.</p></article>
+        <article class="feature-card"><div class="feature-icon">06</div><h3>Delivery management</h3><p>Organise shipments, assign vehicles and drivers, and follow delivery status using your own records.</p></article>
+        <article class="feature-card"><div class="feature-icon">07</div><h3>Fleet intelligence</h3><p>Explore verified fleet data, route planning integrations and evidence-based operational analysis.</p></article>
+      </div>
+    </div></section>
+    <section id="workflow" class="public-section"><div class="section-inner"><div class="section-head"><div class="eyebrow">A straightforward workflow</div><h2>Useful from the first record.</h2><p>FuelIQ is designed to make operational data easier to capture and easier to review.</p></div>
+      <div class="steps"><div class="step"><div class="step-no">STEP 01</div><h3>Add your fleet</h3><p>Enter the vehicles and drivers that belong to the business. The dashboard begins with zero records.</p></div><div class="step"><div class="step-no">STEP 02</div><h3>Record activity</h3><p>Add each refuelling event, trip and fuel price using the details from your own records.</p></div><div class="step"><div class="step-no">STEP 03</div><h3>Review your numbers</h3><p>FuelIQ calculates totals and presents reports from the information your team has saved.</p></div></div>
+    </div></section>
+    <section id="principle" class="public-section white"><div class="section-inner"><div class="cta-strip"><div><h2>Start with a clean workspace.</h2><p>Your data should tell your business story—not somebody else's.</p></div><button class="btn btn-primary" data-action="open-workspace">Open FuelIQ workspace <span>→</span></button></div></div></section>
+  </main>
+  <footer class="footer"><div class="footer-inner"><span>© 2026 FuelIQ. Fleet operations, made clear.</span><span>Workspace preview · No customer data is preloaded</span></div></footer>
+</div>
+<div id="authRoot" class="hidden"></div>
+
+<div id="appView" class="app-shell hidden">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#" data-action="go-home"><span class="brand-mark">FQ</span><span>Fuel<em>IQ</em></span></a>
+    <div class="side-workspace"><small>Current workspace</small><strong><i class="local-dot"></i><span id="workspaceName">My business</span></strong><small id="workspaceRole" class="workspace-role">LOCAL PREVIEW</small></div>
+    <div class="nav-label">Workspace</div>
+    <div class="nav-list">
+      <button class="nav-item active" data-page="overview"><span class="nav-ic">⌂</span>Overview</button>
+      <button class="nav-item" data-page="vehicles"><span class="nav-ic">▤</span>Vehicles</button>
+      <button class="nav-item" data-page="drivers"><span class="nav-ic">◉</span>Drivers</button>
+    </div>
+    <div class="nav-label">Operations</div>
+    <div class="nav-list">
+      <button class="nav-item" data-page="fuel"><span class="nav-ic">◌</span>Fuel records</button>
+      <button class="nav-item" data-page="trips"><span class="nav-ic">⌁</span>Trips</button>
+      <button class="nav-item" data-page="prices"><span class="nav-ic">＄</span>Fuel prices</button>
+      <button class="nav-item" data-page="stations"><span class="nav-ic">⌖</span>Nearby stations</button><button class="nav-item" data-page="maintenance"><span class="nav-ic">⚙</span>Maintenance</button>
+      <button class="nav-item" data-page="deliveries"><span class="nav-ic">▣</span>Deliveries & shipments</button>
+    </div>
+    <div class="nav-label">Intelligence & planning</div>
+    <div class="nav-list">
+      <button class="nav-item" data-page="tracking"><span class="nav-ic">⌖</span>Fleet tracking</button>
+      <button class="nav-item" data-page="routes"><span class="nav-ic">⇢</span>Route planning</button>
+      <button class="nav-item" data-page="assistant"><span class="nav-ic">✦</span>FuelIQ Intelligence</button>
+    </div>
+    <div class="nav-label">Analysis</div>
+    <div class="nav-list">
+      <button class="nav-item" data-page="calculator"><span class="nav-ic">＝</span>Fuel calculator</button>
+      <button class="nav-item" data-page="analytics"><span class="nav-ic">▦</span>Fleet analytics</button><button class="nav-item" data-page="forecast"><span class="nav-ic">↗</span>Fuel forecasts</button><button class="nav-item" data-page="alerts"><span class="nav-ic">!</span>Insights & alerts</button><button class="nav-item" data-page="reports"><span class="nav-ic">▥</span>Reports & data</button><button class="nav-item" data-page="team"><span class="nav-ic">♙</span>Team & access</button><button class="nav-item" data-page="settings"><span class="nav-ic">⚙</span>Company settings</button>
+    </div>
+    <div class="sidebar-bottom">
+      <button class="side-action" data-action="switch-company">↔ Switch company</button>
+      <button class="side-action" data-action="export-backup">↧ Export workspace backup</button>
+      <button class="side-action" data-action="go-home">← Back to website</button>
+      <p id="sidebarStorageNote">Preview mode only. Connect Supabase for shared company workspaces.</p>
+    </div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div class="top-left"><button class="mobile-menu" data-action="toggle-menu" aria-label="Open menu">☰</button><div class="crumb">Workspace <span style="color:#b6aca2">/</span> <strong id="breadcrumb">Overview</strong></div></div>
+      <div class="top-right"><span class="save-state"><i></i><span id="saveState">Saved in this browser</span></span><select class="currency-select" id="currencySelect" aria-label="Display currency"><option value="UGX">UGX</option><option value="USD">USD</option><option value="KES">KES</option><option value="ZAR">ZAR</option><option value="TZS">TZS</option><option value="RWF">RWF</option></select><div class="top-avatar" id="topAvatar" aria-label="Current user">FQ</div></div>
+    </header>
+    <div class="app-content">
+      <div class="local-notice" id="cloudNotice"><span class="notice-icon">i</span><span><strong>Local preview mode.</strong> Configure Supabase to enable company workspaces and multi-user cloud storage.</span></div>
+      <section id="page-overview" class="page active"></section>
+      <section id="page-vehicles" class="page"></section>
+      <section id="page-drivers" class="page"></section>
+      <section id="page-fuel" class="page"></section>
+      <section id="page-trips" class="page"></section>
+      <section id="page-prices" class="page"></section>
+      <section id="page-stations" class="page"></section><section id="page-maintenance" class="page"></section><section id="page-analytics" class="page"></section><section id="page-forecast" class="page"></section><section id="page-alerts" class="page"></section><section id="page-team" class="page"></section>
+      <section id="page-calculator" class="page"></section>
+      <section id="page-reports" class="page"></section><section id="page-settings" class="page"></section>
+      <section id="page-deliveries" class="page"></section><section id="page-tracking" class="page"></section><section id="page-routes" class="page"></section><section id="page-assistant" class="page"></section>
+    </div>
+  </main>
+</div>
+
+<div id="modalRoot"></div><div id="toast" class="toast" role="status" aria-live="polite"></div>
+<input type="file" id="backupInput" accept="application/json,.json" hidden /><input type="file" id="cloudImportBackupInput" accept="application/json,.json" hidden /><input type="file" id="vehicleCsvInput" accept=".csv,text/csv" hidden /><input type="file" id="driverCsvInput" accept=".csv,text/csv" hidden /><input type="file" id="fuelCsvInput" accept=".csv,text/csv" hidden /><input type="file" id="tripCsvInput" accept=".csv,text/csv" hidden /><input type="file" id="maintenanceCsvInput" accept=".csv,text/csv" hidden />
+<script src="supabase-config.js"></script>
+<script src="app.js"></script>
+<script src="logistics.js"></script>
+</body>
+</html>
